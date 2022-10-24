@@ -1,20 +1,21 @@
-Welcome to the kotlin-Vynils wiki!
+# Welcome to the kotlin-Vynils wiki!
 
 ### Integrantes
 
-|           Nombre                    |Correo                         | Rol |
-|-------------------------------------|-------------------------------|---------|
-|Cristian Estivend Velandia Guacaneme |c.velandiag@uniandes.edu.co    |Product owner|
-|Jose Esau Bedoya Vergara             |je.bedoya@uniandes.edu.co      |Scrum Master|
-|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co   |Desarrollador|
-|Daniel Andres Huertas Mercado        |d.huertasm@uniandes.edu.co     |Desarrollador|
+| Nombre | Correo | 
+|---|---|
+|Cristian Estivend Velandia Guacaneme |c.velandiag@uniandes.edu.co |
+|Jose Esau Bedoya Vergara             |je.bedoya@uniandes.edu.co |
+|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co |
+|Daniel Andres Huertas Mercado        |d.huertasm@uniandes.edu.co |
 
 ### Flujo de trabajo 
 
-| Nombre                   | Ubicación (url/directorio)                                       | Propósito                                                                                        |
-|--------------------------|------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| MISW4201-202214-Grupo015 | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo15 | Proyecto backend de E-Porras que gestionara lo correspondiente a la lógica del producto  |
-| MISW4201-202214-Grupo015 | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Frontend-Grupo15 | Proyecto fronten de E-Porras que gestionara toda la parte visible y los usuarios   |
+| Nombre | Ubicación (url/directorio) | Propósito |
+|---|---|---|
+| kotlin-Vynils | https://github.com/Arthur-Ackernman/kotlin-Vynils | Aplicacion Vynils android en kotlin |
+| BackVynils | https://github.com/TheSoftwareDesignLab/BackVynils/tree/heroku-integration | Backend app Vynil en tecnologia Nest JS |
+
 ### Ramas
 
 | Nombre rama | Propósito                                                                                                   | 

@@ -30,5 +30,5 @@
 |----------------------|-----------------------------------------------------------|------------------------------|------------------------|
 | crear rama HU<<XXX>> | Integrantes del equipo                                    | para cada  HU a realizar     | Repositorio principal  |
 | merge a develop      | El integrante del equipo que realizo el cambio            | cuando el cambio es estable  | Repositorio principal   |
-| merge a main       | pipelines definido para el proposito o integrante del equipo  | cuando stagin este  estable  | Repositorio principal   |
+| merge a main       | pipelines definido para el proposito o integrante del equipo  | al finalizar cada sprint  | Repositorio principal   |
                                      

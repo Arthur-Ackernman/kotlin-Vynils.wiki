@@ -1,7 +1,5 @@
 # Inception
 
-# **Requerimientos**
-
 ## Historias de usuario
 
 | Código | Nombre |Descripción|

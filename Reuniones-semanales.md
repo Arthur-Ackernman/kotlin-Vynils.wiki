@@ -1,7 +1,9 @@
-# Semana 1
+# Inception
 
-* Bitacora semana 1: 
+## Semana 1
 
-# Semana 
+* Bitacora semana 1: https://uniandes-my.sharepoint.com/:w:/r/personal/je_bedoya_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B9C6697E1-175D-4079-A52C-28068C7F46DD%7D&file=BITACORA%20DE%20REUNI%C3%93N%20SEMANA_1.docx&action=default&mobileredirect=true
 
-* Bitacor semana 2:
+## Semana 2
+
+* Bitacora semana 2: https://uniandes-my.sharepoint.com/:w:/g/personal/je_bedoya_uniandes_edu_co/EV2HhHn2At5CvG79VT8zhjEBAB_uN5lSAxpPHmNpoV5fIw 

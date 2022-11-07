@@ -7,3 +7,9 @@
 ## Semana 2
 
 * Bitacora semana 2: https://uniandes-my.sharepoint.com/:w:/g/personal/je_bedoya_uniandes_edu_co/EV2HhHn2At5CvG79VT8zhjEBAB_uN5lSAxpPHmNpoV5fIw 
+
+## Semana 3
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EWJwLa4ZbXlPrQr0l-YlOgQBJies1wjCVnvA8izwSR9i5w?e=SYvaCS
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EbwMVEgeC8ZNmBcl2Is1_MABiL0c4IA4y4q16DBVtJ-wzA?e=s0zQqg

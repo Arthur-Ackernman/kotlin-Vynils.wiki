@@ -6,7 +6,7 @@
 |HU02|Consultar la información detallada de un album|5|8|
 
 ## Actividades definidas vs Actividad realizadas
-|Actividad|Descripción|Estimación (horas)|Estimacion real (horas)|
+|Actividad|Descripción|Estimación (horas)|Tiempo real (horas)|
 |---|---|---|---|
 |HU00-1| Genear codigo base de la aplicacion movile|1|2|
 |HU01-1| Generar vista de los catalogos|2|4|
@@ -15,7 +15,7 @@
 |HU01-4| Pruebas unitarias|1|0|
 ||**Total horas**|**7**|**13**|
 
-|Actividad|Descripción|Estimación (horas)|Estimacion real (horas)|
+|Actividad|Descripción|Estimación (horas)|Tiempo real (horas)|
 |---|---|---|---|
 |HU01-5| Documentacion|1|1|
 |HU02-1| Generar vista detalle album|2|3|
@@ -32,4 +32,5 @@
 4. Se puso una tarea que no se iba a realizar, que fue pruebas unitarias y por el contrario no se implemento la actividad de pruebas funcionales 
 5. En la actividad documentación,  se omitio sobre la estimacion realizada, la creación del plan de pruebas
 6. No se considero durante la planeación los tiempos de los script para automatizar las pruebas E2E
+
 

@@ -18,6 +18,13 @@ Para el caso de getCollectors(), sucede algo similar en este caso dentro del cic
 
 ![imagen](https://user-images.githubusercontent.com/98704646/202937046-9164363b-ae72-4408-b398-901d1c687f33.png)
 
+### Composicion de layout
+
+Se estaba usando un LinearLayout dentro de un constraintLayout, para alinear unos elementos pero, esto genera mayor carga a la hora de renderizar los componentes, el cambio que se implementa es dejar solo el constraintLayout y usar sus atributos para disponer los elementos en la interface evitando esa carga adicional. este ajuste se realiza en el recurso album_item.xml, artist_item.xml y collector_item.xml
+
+![imagen](https://user-images.githubusercontent.com/98704646/202938608-27c5833b-35e1-411b-9cca-953097c4cb53.png)
+
+
 
 
 

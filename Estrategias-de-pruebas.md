@@ -16,7 +16,7 @@ En el siguiente video se muestra cómo se ejecutan las pruebas y el resultado pa
 
 # Estrategia de pruebas sprint 2
 
-[Archivo de pruebas sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/je_bedoya_uniandes_edu_co/EdQV8XwpWfBLj1B5n8X10Y8Bz5mBrwTWYspNa5_iYXZj6w?e=pOn2hd)
+[Archivo de pruebas sprint 2](https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/Ed99AXaTJEhLqW-1KfcVQkEBU0xp0mSGYHQ1u9M3fJ0u4g?e=f96VrO)
 
 ## Reporte pruebas 
 

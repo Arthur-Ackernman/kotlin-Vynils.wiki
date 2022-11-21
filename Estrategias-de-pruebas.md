@@ -1,8 +1,8 @@
-# Estrategia de pruebas
+# Estrategia de pruebas sprint 1
 
 [Archivo pruebas ](https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EbwNbYIwupNLmnBKclkaatoBye8_ptjKHJSI0cQ1-1zYlA?e=j4Egxo)
 
-# Reporte pruebas 
+## Reporte pruebas 
 
 ### Se realizan las pruebas para el sprint 1:
 * Se realizan pruebas de la historia de usuario 1, donde se valida que se crea el listado de álbumes.
@@ -13,6 +13,24 @@ Nota: Estas pruebas se realizaron para las versiones de la API de Android 31, 32
 En el siguiente video se muestra cómo se ejecutan las pruebas y el resultado para la ejecución de la versión 32.
 
 [Video pruebas sprint 1 ](https://uniandes-my.sharepoint.com/:v:/g/personal/je_bedoya_uniandes_edu_co/ETo9GpqOV81CtcQZoTvhulgBA1Cl5RxziNEI3TrafT_mxQ?e=tCIeFR)
+
+# Estrategia de pruebas sprint 2
+
+[Archivo de pruebas sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/je_bedoya_uniandes_edu_co/EdQV8XwpWfBLj1B5n8X10Y8Bz5mBrwTWYspNa5_iYXZj6w?e=pOn2hd)
+
+## Reporte pruebas 
+
+* Se realizan pruebas de la historia de usuario 3, donde se valida que se crea el listado de los artistas.
+* Se realizan pruebas de la historia de usuario 4, donde se valida que para cada artista, al hacer click sobre este, muestra los detalles en un fragmento nuevo.
+* Se realizan pruebas de la historia de usuario 5, donde se valida que se crea el listado de los coleccionistas. 
+
+Se adjunta resultado de las pruebas en HTLM
+
+[Resultado pruebas E2E ](https://uniandes-my.sharepoint.com/:u:/g/personal/je_bedoya_uniandes_edu_co/EdD7KGcvzeJHtfPnMt43keMBf1X_6IcmSgNl_zqeQiv3Ig?e=JJfkOX)
+
+En el siguiente video se muestra cómo se ejecutan las pruebas y el resultado para la ejecución de la versión 32.
+
+## Reporte pruebas perfil de la aplicación
 
 
 

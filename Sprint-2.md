@@ -25,7 +25,10 @@ Se estaba usando un LinearLayout dentro de un constraintLayout, para alinear uno
 ![imagen](https://user-images.githubusercontent.com/98704646/202938608-27c5833b-35e1-411b-9cca-953097c4cb53.png)
 
 Evitar sobrecarga en el pintado de los elementos
- imagen:!!!
+ imagen:
+
+![image](https://user-images.githubusercontent.com/98715201/202944898-731a4aac-fc74-44d7-855e-114e19944032.png)
+
 
 ### Retirar import sin usar
 Se hace un barrido por las diferentes archivos y se remueven los import de paquetes o librerias que no se esten usando. 

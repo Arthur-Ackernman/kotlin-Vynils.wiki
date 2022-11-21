@@ -30,6 +30,8 @@ Se adjunta resultado de las pruebas en HTLM
 
 En el siguiente video se muestra cómo se ejecutan las pruebas y el resultado para la ejecución de la versión 32.
 
+[Video de pruebas sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/je_bedoya_uniandes_edu_co/EeSCTbgiGHtNhj46UQVi0v8BFV4ec4tqFRsUq-oVeoWiuQ?e=rEzmQ9)
+
 ## Reporte pruebas perfil de la aplicación
 
 

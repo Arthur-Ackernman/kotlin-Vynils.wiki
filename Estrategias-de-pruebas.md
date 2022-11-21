@@ -38,15 +38,14 @@ Se ejecutaron pruebas manuales de la aplicación en los dispositivos definidos e
 La aplicación se ejecutó correctamete en todos los dispositivos (Versiones 10, 11, 12 y 13 de Android)
 
 ### Google Pixel 5:
-![pixel](https://user-images.githubusercontent.com/97861299/202946430-de8a660c-7bf6-43df-9ec0-c318314b0204.jpg)
 
 <img src="https://user-images.githubusercontent.com/97861299/202946430-de8a660c-7bf6-43df-9ec0-c318314b0204.jpg" alt="drawing" width="200"/>
 
 ### Samsung Galaxy A51:
-![samsung_a51](https://user-images.githubusercontent.com/97861299/202946485-1bc5f33d-5221-4c78-b77c-bba6b7c746ea.jpg)
+<img src="https://user-images.githubusercontent.com/97861299/202946485-1bc5f33d-5221-4c78-b77c-bba6b7c746ea.jpg" alt="drawing" width="200"/>
 
 ### Samsung j6:
-![j6](https://user-images.githubusercontent.com/97861299/202946555-74b3db02-70f6-432c-a695-337799623871.jpg)
+<img src="https://user-images.githubusercontent.com/97861299/202946555-74b3db02-70f6-432c-a695-337799623871.jpg" alt="drawing" width="200"/>
 
 
 ## Reporte pruebas perfil de la aplicación

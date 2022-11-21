@@ -18,10 +18,13 @@ Se estaba usando un LinearLayout dentro de un constraintLayout, para alinear uno
 
 ![imagen](https://user-images.githubusercontent.com/98704646/202938608-27c5833b-35e1-411b-9cca-953097c4cb53.png)
 
-Evitar sobrecarga en el pintado de los elementos
- imagen:
+Mejorar sobrecarga al pintar elementos
 
 <img width="362" alt="image" src="https://user-images.githubusercontent.com/98715201/202945831-0a16970d-fd20-49f1-b8d7-1850820b979b.png">
+
+Se retira el loading y se modifica el codigo para que la imagen sea la que muestre el mismo. 
+
+![imagen](https://user-images.githubusercontent.com/98704646/202947387-718b52bc-0a3d-4261-968f-b5b486262295.png)
 
 
 ### Retirar import sin usar

@@ -32,6 +32,21 @@ En el siguiente video se muestra cómo se ejecutan las pruebas y el resultado pa
 
 [Video de pruebas sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/je_bedoya_uniandes_edu_co/EeSCTbgiGHtNhj46UQVi0v8BFV4ec4tqFRsUq-oVeoWiuQ?e=rEzmQ9)
 
+## Reporte pruebas manuales en dispositivos físicos
+
+Se ejecutaron pruebas manuales de la aplicación en los dispositivos definidos en la estrategia de pruebas.
+La aplicación se ejecutó correctamete en todos los dispositivos (Versiones 10, 11, 12 y 13 de Android)
+
+### Google Pixel 5:
+![pixel](https://user-images.githubusercontent.com/97861299/202946430-de8a660c-7bf6-43df-9ec0-c318314b0204.jpg)
+
+### Samsung Galaxy A51:
+![samsung_a51](https://user-images.githubusercontent.com/97861299/202946485-1bc5f33d-5221-4c78-b77c-bba6b7c746ea.jpg)
+
+### Samsung j6:
+![j6](https://user-images.githubusercontent.com/97861299/202946555-74b3db02-70f6-432c-a695-337799623871.jpg)
+
+
 ## Reporte pruebas perfil de la aplicación
 
 

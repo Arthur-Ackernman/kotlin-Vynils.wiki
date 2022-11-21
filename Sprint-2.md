@@ -3,3 +3,21 @@
 Resumen de actividades trabajadas durante el sprint, para mas detalle por favor consultar el [proyecto](https://github.com/users/Arthur-Ackernman/projects/1/views/8)
 
 ![imagen](https://user-images.githubusercontent.com/98704646/201555035-637e8f79-bb90-4689-a5fd-9ff6edd23b3e.png)
+
+# Micro-optimizaciones
+
+A continuación se listan las micro optimizaciones que se realizaron sobre el codigo de la aplicacion Vynils
+
+### Creacion de objetos en ciclo
+
+En el metodo getAlbums(), al tomar la respuesta de endpoint y recorrer esta respuesta, se estaba creando usando un objeto temporal dentro del ciclo  para recibir los datos y despues asignarlos al objeto Album, se modifica creando el objeto antes del ciclo como se ve en la siguiente imagen. 
+
+![imagen](https://user-images.githubusercontent.com/98704646/202936868-389a2592-55a4-43f9-addd-1480655be4db.png)
+
+Para el caso de getCollectors(), sucede algo similar en este caso dentro del ciclo se estaban creando dos objetos que se usaban para enviar el objeto a la lista que devuelve la función, aparte del cambio comentado en el punto anterior, se elimina la variable collector para enviar directamente el objeto como parametro y adicionarlo a la lista
+
+![imagen](https://user-images.githubusercontent.com/98704646/202937046-9164363b-ae72-4408-b398-901d1c687f33.png)
+
+
+
+

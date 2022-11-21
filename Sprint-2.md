@@ -27,7 +27,7 @@ Se estaba usando un LinearLayout dentro de un constraintLayout, para alinear uno
 Evitar sobrecarga en el pintado de los elementos
  imagen:
 
-![image](https://user-images.githubusercontent.com/98715201/202944898-731a4aac-fc74-44d7-855e-114e19944032.png)
+<img width="362" alt="image" src="https://user-images.githubusercontent.com/98715201/202945831-0a16970d-fd20-49f1-b8d7-1850820b979b.png">
 
 
 ### Retirar import sin usar

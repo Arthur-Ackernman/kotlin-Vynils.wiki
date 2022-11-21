@@ -4,7 +4,7 @@
 
 # Diagrama de Componentes: 
 
-![image](https://user-images.githubusercontent.com/98715201/200215718-c8db1b0b-36b3-4832-86ff-fe0dac6f278b.png)
+![image](https://user-images.githubusercontent.com/98715201/202938333-83f7fd83-f1f0-4ed7-8748-1b74ac8d81d0.png)
 
 
 # Modelo de Paquetes : 

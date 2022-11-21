@@ -21,6 +21,7 @@ Se estaba usando un LinearLayout dentro de un constraintLayout, para alinear uno
 Mejorar sobrecarga al pintar elementos
 
 <img width="362" alt="image" src="https://user-images.githubusercontent.com/98715201/202945831-0a16970d-fd20-49f1-b8d7-1850820b979b.png">
+<img width="359" alt="image" src="https://user-images.githubusercontent.com/98715201/202952768-b7a7aaa0-2671-479f-98f2-2ee486fa50e1.png">
 
 Se retira el loading y se modifica el codigo para que la imagen sea la que muestre el mismo. 
 

@@ -23,9 +23,10 @@ En el siguiente [MIRO](https://miro.com/app/board/uXjVPEyJZZk=/?share_link_id=15
 
 ## Metodologia: Estrella de mar
 
-En el siguiente [MIRO](https://miro.com/app/board/uXjVPEyJZZk=/?share_link_id=155795300035) puede encontrar la actividad realizada
+En el siguiente [MIRO](https://miro.com/app/board/uXjVP_EqBPc=/?share_link_id=407667587191) puede encontrar el miro sobre el cual se realizo la actividad.
 
 ![imagen](https://user-images.githubusercontent.com/98704646/204164528-4d8679fd-9ad2-47ae-b0f2-75b3c11a3534.png)
+
 ![imagen](https://user-images.githubusercontent.com/98704646/204164535-11be9a09-3ed3-496f-b0b9-87e3d64a58ca.png)
 
 

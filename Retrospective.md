@@ -25,8 +25,10 @@ En el siguiente [MIRO](https://miro.com/app/board/uXjVPEyJZZk=/?share_link_id=15
 
 En el siguiente [MIRO](https://miro.com/app/board/uXjVPEyJZZk=/?share_link_id=155795300035) puede encontrar la actividad realizada
 
-![imagen](https://user-images.githubusercontent.com/98704646/201253207-0b2e3aa3-d533-45d8-91f2-7634cfd2e532.png)
+![imagen](https://user-images.githubusercontent.com/98704646/204164528-4d8679fd-9ad2-47ae-b0f2-75b3c11a3534.png)
+![imagen](https://user-images.githubusercontent.com/98704646/204164535-11be9a09-3ed3-496f-b0b9-87e3d64a58ca.png)
 
-![imagen](https://user-images.githubusercontent.com/98704646/201253235-6e30770d-d74c-49e9-8d48-7a6398c8d16a.png)
+
+
 
 

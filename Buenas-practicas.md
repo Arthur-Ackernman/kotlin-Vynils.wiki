@@ -1,6 +1,6 @@
 ##  Memoria
-Se usa el lint de adroid studio para revisar las sugerencias a nivel de memoria
-* Se realizan microoptimizaciones [ver micro optimizaciones](ddd)
+Se usa el lint de adroid studio para revisar las sugerencias a nivel de memoria, refactorizacion de codigo, etc.
+* Se realizan micro optimizaciones [ver micro optimizaciones](https://github.com/Arthur-Ackernman/kotlin-Vynils/wiki/Micro-optimizaciones)
 
 ## Evitar ANRs
 Se implementan corutinas para realizar las peticiones a los endpoint para listar, albumes, detalle albumes, coleccionistas, detalle coleccionista,  artistas, detalle artistas, creacion de album y artista,  las cuales apoyan las siguientes estrategias para evitar ANRs. 

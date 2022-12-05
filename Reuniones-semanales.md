@@ -26,3 +26,6 @@
 
 ## Semana 7
 * Bitacora semana 7: https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EVd7aH9Od7xPsILL-gMyNpcBcDCAjzqwMjyoVWKkew2mBg?e=bxrn6S
+
+## Semana 8
+* Bitacora semana 8: https://uniandes-my.sharepoint.com/:b:/g/personal/je_bedoya_uniandes_edu_co/EVd7aH9Od7xPsILL-gMyNpcBcDCAjzqwMjyoVWKkew2mBg?e=bxrn6S
